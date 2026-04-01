@@ -80,15 +80,11 @@ r=corr(x,y,n1);
 plot2d3('gnn',r);
 ```
 # OUTPUT:
-1.Mean of X =	
-  Mean of Y =	
-2.Variance of X =  
-  Variance of Y	= 
-# Cross Correlation 
-Type in the reference sequence = [] 
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/39fd8851-079b-4653-9701-af2c0f363e6d" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/005436ba-fcda-40a0-bd78-915880d6bb67" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/cef3576e-293a-42c8-b83d-0e7dace95535" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/e7bf4876-6113-426d-9e70-0b9d72dc2295" />
 
-Type in the second sequence = [] 
-# OUTPUT WAVEFORM:
 
 # RESULT:
 Thus the mean , variance and cross correlation are executed in Scilab and output is verified.
